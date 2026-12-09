@@ -59,7 +59,7 @@
     "@n8n/sandbox-client": "0.0.4",
     "@n8n/utils": "workspace:*",
     "@n8n/workflow-sdk": "workspace:*",
-    "linkedom": "^0.18.9",
+    "linkedom": "^0.18.13",
     "luxon": "catalog:",
     "fast-glob": "catalog:",
     "csv-parse": "6.2.1",
