@@ -65,7 +65,7 @@
     "ag-grid-vue3": "^34.1.1",
     "array.prototype.tosorted": "1.1.4",
     "axios": "catalog:",
-    "bowser": "2.11.0",
+    "bowser": "2.15.0",
     "change-case": "^5.4.4",
     "chart.js": "^4.4.0",
     "comlink": "^4.4.1",
