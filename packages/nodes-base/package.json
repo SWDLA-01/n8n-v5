@@ -916,7 +916,7 @@
     "cron": "catalog:",
     "csv-parse": "5.5.0",
     "currency-codes": "2.1.0",
-    "eventsource": "2.0.2",
+    "eventsource": "3.0.0",
     "fast-glob": "catalog:",
     "fastest-levenshtein": "catalog:",
     "fflate": "0.7.4",
